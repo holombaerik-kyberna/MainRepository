@@ -1,4 +1,5 @@
 ﻿import sys
+sys.stdout.reconfigure(encoding='utf-8')
 
 # Проверяем, пришло ли сообщение от C#
 if len(sys.argv) > 1:
